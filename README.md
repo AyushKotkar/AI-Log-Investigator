@@ -12,19 +12,19 @@ Support Package (ZIP)
         ▼
 ┌─────────────────────────────────────────────────────────┐
 │                  INGESTION PIPELINE                     │
-│  ZipExtractor → LogParser → LogChunker → Embedder      │
+│  ZipExtractor → LogParser → LogChunker → Embedder       │ 
 └───────────────────┬────────────────────┬────────────────┘
                     │                    │
                     ▼                    ▼
           ┌─────────────────┐  ┌──────────────────┐
-          │   MongoDB        │  │   Qdrant (Vecs)  │
-          │  Structured Logs │  │  Semantic Chunks │
+          │   MongoDB       │  │   Qdrant (Vecs)  │
+          │  Structured Logs│  │  Semantic Chunks │
           └────────┬────────┘  └────────┬─────────┘
                    │                    │
                    └──────────┬─────────┘
                               ▼
               ┌───────────────────────────────┐
-              │     AGENTIC RAG PIPELINE       │
+              │     AGENTIC RAG PIPELINE      │
               │                               │
               │  ┌─────────────────────────┐  │
               │  │   Gemini (ReAct Agent)  │  │
@@ -46,7 +46,7 @@ Support Package (ZIP)
                     ┌─────────┴──────────┐
                     ▼                    ▼
             ┌──────────────┐   ┌──────────────────┐
-            │   CLI Loop   │   │   FastAPI /query  │
+            │   CLI Loop   │   │   FastAPI /query │
             └──────────────┘   └──────────────────┘
 ```
 
